@@ -1,8 +1,9 @@
 xMadHack's
 # [XMH] Tools
 
-Wiki links:
-[Wiki Home](Home)
+## Wiki links
+- [Wiki Home](Home)
+- [Help and Support](Help)
 
 ![Img](https://i.imgur.com/2njVAbo.png?1)
 
